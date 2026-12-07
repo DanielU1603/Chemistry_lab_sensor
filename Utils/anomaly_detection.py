@@ -1,7 +1,19 @@
 import numpy as np
 
 
-def anomaly_detection(df, sigma): 
+def anomaly_detection(df, sigma)-> dict: 
+
+    """DESCRIPTION: this function gets a dataframe
+    as input to analyze all the values inside
+    a column with the purpose of discovering outliers
+    using a standard deviation threeshold
+
+    ARGUMENTS: a dataframe with CO2, Temperature
+    and pressure values
+    
+    OUTPUT: a dictionary of dictionaries
+    especifying column, value and row where
+    the outlier was found"""
 
     anomalies_dic = {"status": "no anomalies detected"}
     anomalies = []

@@ -37,7 +37,7 @@ def data_validation(df):
        return missing_column_error
    
 
-#detects missing value
+
    for column in df:
         for value in df[column]:
             if pd.isna(value):
@@ -47,7 +47,7 @@ def data_validation(df):
                 return missing_value_errors
 
 
-#detects data type_error
+
 
    for column in df: 
         for index, value in enumerate(df[column]):

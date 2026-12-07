@@ -1,6 +1,6 @@
 import pandas as pd
 
-from functions import visualization
+from main import visualization
 
 dummy_df = pd.DataFrame(columns="temperature", data=[1, 1, 1, 1, 1])
 
